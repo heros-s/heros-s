@@ -1,6 +1,6 @@
 <div align="center">
 
-# Olá, eu sou Heros Dinão 👋
+# Olá, eu sou Heros Dinão!
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=F59E0B&center=true&vCenter=true&width=720&lines=BI+e+automa%C3%A7%C3%A3o+com+IA+para+%C3%A1reas+comerciais+e+financeiras;Dashboards+executivos+e+agentes+de+IA+em+produ%C3%A7%C3%A3o;Dados+que+viram+decis%C3%A3o%2C+processo+manual+que+some" alt="BI e automação com IA" />
 
